@@ -1,0 +1,9 @@
+Scenario,Algorithm,Avg_Waiting_Time,Avg_Turnaround_Time
+Scenariusz 1,FCFS,259.35,269.85
+Scenariusz 1,LCFS,408.5,419.0
+Scenariusz 2,FCFS,587.0,597.5
+Scenariusz 2,LCFS,304.13,314.63
+Scenariusz 3,FCFS,295.92,305.88
+Scenariusz 3,LCFS,294.74,304.7
+Scenariusz 4,FCFS,331.63,339.33
+Scenariusz 4,LCFS,341.49,349.19
